@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Todo List — TS</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 30px auto; padding: 0 20px; }
+    input, button { padding: 8px 12px; font-size: 16px; }
+    #new-todo { width: 65%; }
+    #search { width: 70%; margin-top: 10px; }
+    .filters { margin: 10px 0; }
+    .filters button { margin-right: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Мои задачи</h1>
+
+  <div>
+    <input type="text" id="new-todo" placeholder="Новая задача..." />
+    <button id="add-btn">Добавить</button>
+  </div>
+
+  <div class="filters">
+    <button class="allBtn">Все</button>
+    <button class="active">Активные</button>
+    <button class="completed">Выполненные</button>
+  </div>
+
+  <div>
+    <input type="text" id="search" placeholder="Поиск задач..." />
+  </div>
+
+  <div id="stats" style="margin: 10px 0; color: #555;"></div>
+
+  <ul id="todo-list"></ul>
+
+  <script src="src/main.ts"></script>
+</body>
+</html>
