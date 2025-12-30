@@ -88,7 +88,7 @@
 
 Готов к сотрудничеству, стажировкам и интересным задачам!
 
-- 📧 **Email**: [maxas1488@gmail.com]  
+- 📧 **Email**: [turchin2003@outlook.com]  
 - 💼 **Telegram**: [@fex_d]  
 - 🔗 **Канал в телеграме**: [https://t.me/devopsfex_d]
 - 🔗 **Портфолио**: [https://github.com/Fe1exxx?tab=repositories]
